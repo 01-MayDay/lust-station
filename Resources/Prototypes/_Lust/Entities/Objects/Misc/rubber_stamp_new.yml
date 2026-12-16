@@ -1,0 +1,13 @@
+- type: entity
+  name: ved vrach rubber stamp
+  parent: RubberStampBase
+  id: ved-vrach-stamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-ved-vrach
+    stampedColor: "#4194e2"
+    stampState: "paper_stamp-ved-vrach"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-ved-vrach
