@@ -1,13 +1,83 @@
 - type: entity
-  name: ved vrach rubber stamp
+  name: leading doctor's rubber stamp
   parent: RubberStampBase
-  id: ved-vrach-stamp
+  id: LeadingDoctorStamp
   categories: [ DoNotMap ]
   components:
   - type: Stamp
-    stampedName: stamp-component-stamped-name-ved-vrach
-    stampedColor: "#4194e2"
-    stampState: "paper_stamp-ved-vrach"
+    stampedName: stamp-component-stamped-name-leading-doctor
+    stampedColor: "#AFEEEE"
+    stampState: "paper_stamp-leading-doctor"
   - type: Sprite
     sprite: _Lust/Objects/Misc/new_stamps.rsi
-    state: stamp-ved-vrach
+    state: stamp-leading-doctor
+
+- type: entity
+  name: leading scientist's rubber stamp
+  parent: RubberStampBase
+  id: LeadingScientistStamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-leading-scientist
+    stampedColor: "#8A2BE2"
+    stampState: "paper_stamp-leading-scientist"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-leading-scientist
+
+- type: entity
+  name: leading engineer's rubber stamp
+  parent: RubberStampBase
+  id: LeadingEngineerStamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-leading-engineer
+    stampedColor: "#DAA520"
+    stampState: "paper_stamp-leading-engineer"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-leading-engineer
+
+- type: entity
+  name: security instructor's rubber stamp
+  parent: RubberStampBase
+  id: SecurityInstructorStamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-security-instructor
+    stampedColor: "#B22222"
+    stampState: "paper_stamp-security-instructor"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-security-instructor
+
+- type: entity
+  name: blue shield officer's rubber stamp
+  parent: RubberStampBase
+  id: BlueShieldOfficerStamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-blue-shield-officer
+    stampedColor: "#00008B"
+    stampState: "paper_stamp-blue-shield-officer"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-blue-shield-officer
+
+- type: entity
+  name: ISN officer's rubber stamp
+  parent: RubberStampBase
+  id: ISNOfficerStamp
+  categories: [ DoNotMap ]
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-isn-officer
+    stampedColor: "#808080"
+    stampState: "paper_stamp-isn-officer"
+  - type: Sprite
+    sprite: _Lust/Objects/Misc/new_stamps.rsi
+    state: stamp-isn-officer

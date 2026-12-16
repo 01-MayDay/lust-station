@@ -9,6 +9,24 @@
   "states": [
     {
       "name": "stamp-ved-vrach"
+    },
+    {
+      "name": "stamp-leading-doctor"
+    },
+    {
+      "name": "stamp-leading-scientist"
+    },
+    {
+      "name": "stamp-leading-engineer"
+    },
+    {
+      "name": "stamp-security-instructor"
+    },
+    {
+      "name": "stamp-blue-shield-officer"
+    },
+    {
+      "name": "stamp-isn-officer"
     }
   ]
 }
