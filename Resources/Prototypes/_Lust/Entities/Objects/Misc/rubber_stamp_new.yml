@@ -1,5 +1,6 @@
 - type: entity
   name: ent-LeadingDoctorStamp
+  description: ent-LeadingDoctorStamp.desc
   parent: RubberStampBase
   id: LeadingDoctorStamp
   categories: [ DoNotMap ]
@@ -14,6 +15,7 @@
 
 - type: entity
   name: ent-LeadingScientistStamp
+  description: ent-LeadingScientistStamp.desc
   parent: RubberStampBase
   id: LeadingScientistStamp
   categories: [ DoNotMap ]
@@ -28,6 +30,7 @@
 
 - type: entity
   name: ent-LeadingEngineerStamp
+  description: ent-LeadingEngineerStamp.desc
   parent: RubberStampBase
   id: LeadingEngineerStamp
   categories: [ DoNotMap ]
@@ -42,6 +45,7 @@
 
 - type: entity
   name: ent-SecurityInstructorStamp
+  description: ent-SecurityInstructorStamp.desc
   parent: RubberStampBase
   id: SecurityInstructorStamp
   categories: [ DoNotMap ]
@@ -56,6 +60,7 @@
 
 - type: entity
   name: ent-BlueShieldOfficerStamp
+  description: ent-BlueShieldOfficerStamp.desc
   parent: RubberStampBase
   id: BlueShieldOfficerStamp
   categories: [ DoNotMap ]
@@ -70,6 +75,7 @@
 
 - type: entity
   name: ent-ISNOfficerStamp
+  description: ent-ISNOfficerStamp.desc
   parent: RubberStampBase
   id: ISNOfficerStamp
   categories: [ DoNotMap ]
